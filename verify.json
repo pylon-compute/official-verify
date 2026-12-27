@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-28",
+  "legal_entity": "Pylon Compute, Inc.",
+  "jurisdiction": "Colorado, USA",
+  "colorado_entity_id": "#20268398048",
+  "location": "Denver, CO, USA",
+  "github_org": "https://github.com/pylon-compute",
+  "enterprise_tech_site": "https://pyloncompute.us",
+  "verify_registry": "https://pyloncompute.com/verify/",
+  "app_portal": "https://tokenplus.pro",
+  "domain_roles": {
+    "pyloncompute.us": "Enterprise technology and GPU orchestration infrastructure documentation (B2B software only).",
+    "pyloncompute.com/verify/": "Authoritative official verification registry for entities, domains, partners, and ecosystem channels.",
+    "tokenplus.pro": "Official application portal for the TokenPlus AI ecosystem."
+  },
+  "enterprise_partners": [
+    {
+      "vendor": "Red Hat Partner Connect",
+      "record_type": "Org ID",
+      "partner_id": "20913675",
+      "catalog_id": "6b168d5dcb9c2b9959e2d1fe",
+      "verification_url": "https://catalog.redhat.com/en/software/applications/detail/6b168d5dcb9c2b9959e2d1fe",
+      "scope": "Enterprise infrastructure software listing only."
+    },
+    {
+      "vendor": "Intel Partner Alliance",
+      "record_type": "Partner ID",
+      "partner_id": "30000036684",
+      "storefront_id": "a5Scv000000AVybEAG",
+      "verification_url": "https://www.intel.com/content/www/us/en/partner/showcase/storefront/a5Scv000000AVybEAG/pylon-compute.html",
+      "scope": "Enterprise infrastructure software listing only."
+    }
+  ],
+  "ecosystem_channels_separate_from_partners": {
+    "separation_notice": "These ecosystem channels and smart contract records are strictly separate from enterprise software partner listings above.",
+    "x_official": "https://x.com/TokenPlus_AI",
+    "youtube_official": "https://www.youtube.com/@TokenPlus_AI",
+    "telegram_official": "https://t.me/tokenplusai",
+    "bsc_token_contract": "0x85302FEdc4a4DA4acD2b006425fbbF4CD1b53449",
+    "disclaimer": "Non-equity and non-endorsement notice: enterprise software partner records apply solely to Pylon Compute, Inc.'s infrastructure software and do not represent endorsement, sponsorship, or equity backing of any digital asset or ecosystem token. Verify all official links at https://pyloncompute.com/verify/."
+  }
+}
